@@ -1,8 +1,8 @@
 Welcome to the unc_codingbootcamp_project1 wiki!
 
-API Related Functions and Data Structures:
+**API Related Functions and Data Structures:**
 
-callItunesApi(search):  Takes in search criteria and calls the iTunes API, and extracts the needed datasets to create a results object.
+**callItunesApi(search)**:  Takes in search criteria and calls the iTunes API, and extracts the needed datasets to create a results object.
 
 itunesObj = {
       artistName: Name of Artist 
